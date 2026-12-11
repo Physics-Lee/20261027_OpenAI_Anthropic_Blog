@@ -1013,8 +1013,7 @@
   "url": "https://openai.com/index/codex-quantum-computing-experiments",
   "published": "2026-09-08",
   "category": "Applied AI",
-  "summary": "See how an MIT researcher uses GPT-5.6 Sol with Codex to autonomously run quantum computing experiments, analyze results, and calibrate qubits.",
-  "is_new": false
+  "summary": "See how an MIT researcher uses GPT-5.6 Sol with Codex to autonomously run quantum computing experiments, analyze results, and calibrate qubits."
  },
  "https://openai.com/index/the-work-now-within-reach": {
   "source": "openai",
@@ -1022,8 +1021,7 @@
   "url": "https://openai.com/index/the-work-now-within-reach",
   "published": "2026-09-08",
   "category": "Company",
-  "summary": "Explore how more capable, affordable AI can expand the work people and businesses can accomplish—and make growth more economical.",
-  "is_new": false
+  "summary": "Explore how more capable, affordable AI can expand the work people and businesses can accomplish—and make growth more economical."
  },
  "https://openai.com/index/introducing-chatgpt-images-2-5": {
   "source": "openai",
@@ -1031,8 +1029,7 @@
   "url": "https://openai.com/index/introducing-chatgpt-images-2-5",
   "published": "2026-09-08",
   "category": "Product",
-  "summary": "ChatGPT Images 2.5 helps turn your ideas, sketches, and reference photos into more personalized, polished images that better reflect your ideas.",
-  "is_new": false
+  "summary": "ChatGPT Images 2.5 helps turn your ideas, sketches, and reference photos into more personalized, polished images that better reflect your ideas."
  },
  "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms": {
   "source": "openai",
@@ -1040,8 +1037,7 @@
   "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
   "published": "2026-09-08",
   "category": "Company",
-  "summary": "OpenAI is expanding support for journalism with tools, training, and partnerships for students, educators, journalists, and news organizations.",
-  "is_new": false
+  "summary": "OpenAI is expanding support for journalism with tools, training, and partnerships for students, educators, journalists, and news organizations."
  },
  "https://openai.com/index/navier-stokes-solution": {
   "source": "openai",
@@ -1049,8 +1045,7 @@
   "url": "https://openai.com/index/navier-stokes-solution",
   "published": "2026-09-08",
   "category": "Research",
-  "summary": "We’re sharing an AI-generated solution to the Navier–Stokes Millennium Prize Problem, including a writeup and a formal proof in Lean.",
-  "is_new": false
+  "summary": "We’re sharing an AI-generated solution to the Navier–Stokes Millennium Prize Problem, including a writeup and a formal proof in Lean."
  },
  "https://openai.com/index/teen-development-research-grants": {
   "source": "openai",
@@ -1058,8 +1053,7 @@
   "url": "https://openai.com/index/teen-development-research-grants",
   "published": "2026-09-08",
   "category": "Safety and Alignment",
-  "summary": "Apply now for OpenAI’s $5 million grant program supporting independent research on how generative AI affects teen development, well-being, and safety.",
-  "is_new": false
+  "summary": "Apply now for OpenAI’s $5 million grant program supporting independent research on how generative AI affects teen development, well-being, and safety."
  },
  "https://openai.com/index/1password": {
   "source": "openai",
@@ -1067,8 +1061,7 @@
   "url": "https://openai.com/index/1password",
   "published": "2026-09-08",
   "category": "",
-  "summary": "Engineers at 1Password use Codex to rapidly build new features and internal tools, reaching production-readiness while maintaining rigorous security policies.",
-  "is_new": false
+  "summary": "Engineers at 1Password use Codex to rapidly build new features and internal tools, reaching production-readiness while maintaining rigorous security policies."
  },
  "https://openai.com/index/supporting-independent-journalism-in-ukraine": {
   "source": "openai",
@@ -1076,8 +1069,7 @@
   "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
   "published": "2026-09-07",
   "category": "Global Affairs",
-  "summary": "OpenAI, AIRPPU and WAN-IFRA launch an AI program to help Ukrainian news organizations strengthen innovation, resilience, and independent journalism.",
-  "is_new": false
+  "summary": "OpenAI, AIRPPU and WAN-IFRA launch an AI program to help Ukrainian news organizations strengthen innovation, resilience, and independent journalism."
  },
  "https://openai.com/index/an-alien-mind": {
   "source": "openai",
@@ -1085,8 +1077,7 @@
   "url": "https://openai.com/index/an-alien-mind",
   "published": "2026-09-06",
   "category": "Safety and Alignment",
-  "summary": "Jakub Pachocki reflects on increasingly capable AI and the challenge of keeping it aligned. He calls for stronger safeguards and international coordination.",
-  "is_new": false
+  "summary": "Jakub Pachocki reflects on increasingly capable AI and the challenge of keeping it aligned. He calls for stronger safeguards and international coordination."
  },
  "https://openai.com/index/research-acceleration-view-inside-openai": {
   "source": "openai",
@@ -1094,8 +1085,7 @@
   "url": "https://openai.com/index/research-acceleration-view-inside-openai",
   "published": "2026-09-06",
   "category": "Research",
-  "summary": "Inside OpenAI, coding agents are reshaping AI research. Explore early data on agent usage, experiment velocity, task complexity, and research acceleration.",
-  "is_new": false
+  "summary": "Inside OpenAI, coding agents are reshaping AI research. Explore early data on agent usage, experiment velocity, task complexity, and research acceleration."
  },
  "https://openai.com/index/daybreak-for-frontline-defenders": {
   "source": "openai",
@@ -11459,7 +11449,7 @@
   "published": "2026-12-03",
   "category": "Safety and Alignment",
   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/intuit": {
   "source": "openai",
@@ -11468,7 +11458,7 @@
   "published": "2026-12-03",
   "category": "",
   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/pillsbury": {
   "source": "openai",
@@ -11477,7 +11467,7 @@
   "published": "2026-12-03",
   "category": "",
   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/the-demand-for-frontier-intelligence": {
   "source": "openai",
@@ -11486,7 +11476,7 @@
   "published": "2026-12-02",
   "category": "Research",
   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/leave-a-nest": {
   "source": "openai",
@@ -11495,7 +11485,7 @@
   "published": "2026-12-02",
   "category": "",
   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/expanding-our-salesforce-partnership": {
   "source": "openai",
@@ -11504,7 +11494,7 @@
   "published": "2026-12-02",
   "category": "Company",
   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/joint-statement-post-quantum-cryptography": {
   "source": "openai",
@@ -11512,8 +11502,8 @@
   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
   "published": "2026-12-02",
   "category": "Security",
-  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-  "is_new": true
+  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/godaddy": {
   "source": "openai",
@@ -11522,7 +11512,7 @@
   "published": "2026-12-02",
   "category": "",
   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/momentic": {
   "source": "openai",
@@ -11531,7 +11521,7 @@
   "published": "2026-12-02",
   "category": "Startup",
   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
   "source": "openai",
@@ -11540,7 +11530,7 @@
   "published": "2026-12-02",
   "category": "Product",
   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/openai-aws-reinvent-2026": {
   "source": "openai",
@@ -11549,7 +11539,7 @@
   "published": "2026-12-01",
   "category": "Company",
   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/netomi-2026": {
   "source": "openai",
@@ -11558,7 +11548,7 @@
   "published": "2026-11-30",
   "category": "Startup",
   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/people-must-remain-in-control-of-the-future": {
   "source": "openai",
@@ -11567,7 +11557,7 @@
   "published": "2026-11-30",
   "category": "Company",
   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/smart-biz-it-dots": {
   "source": "openai",
@@ -11576,7 +11566,7 @@
   "published": "2026-11-30",
   "category": "",
   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
   "source": "openai",
@@ -11585,7 +11575,7 @@
   "published": "2026-11-24",
   "category": "Science",
   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/searching-for-distant-planets-with-astra": {
   "source": "openai",
@@ -11594,7 +11584,7 @@
   "published": "2026-11-24",
   "category": "Science",
   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/clay-plugins-openai": {
   "source": "openai",
@@ -11603,7 +11593,7 @@
   "published": "2026-11-24",
   "category": "",
   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/ifood": {
   "source": "openai",
@@ -11612,7 +11602,7 @@
   "published": "2026-11-24",
   "category": "",
   "summary": "",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/intentful-dots": {
   "source": "openai",
@@ -11621,7 +11611,7 @@
   "published": "2026-11-24",
   "category": "",
   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/introducing-shirudo": {
   "source": "openai",
@@ -11630,7 +11620,7 @@
   "published": "2026-11-23",
   "category": "Security",
   "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": {
   "source": "openai",
@@ -11639,7 +11629,7 @@
   "published": "2026-11-23",
   "category": "Webinars",
   "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
   "source": "openai",
@@ -11648,7 +11638,7 @@
   "published": "2026-11-23",
   "category": "Startup",
   "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/perplexity-and-intelligence": {
   "source": "openai",
@@ -11657,7 +11647,7 @@
   "published": "2026-11-22",
   "category": "Research",
   "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/combatting-adversarial-distillation": {
   "source": "openai",
@@ -11666,7 +11656,7 @@
   "published": "2026-11-20",
   "category": "",
   "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/hebbia": {
   "source": "openai",
@@ -11675,7 +11665,7 @@
   "published": "2026-11-20",
   "category": "",
   "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/introducing-medchembench": {
   "source": "openai",
@@ -11684,7 +11674,7 @@
   "published": "2026-11-20",
   "category": "Research",
   "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
   "source": "openai",
@@ -11693,7 +11683,7 @@
   "published": "2026-11-19",
   "category": "Engineering",
   "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
   "source": "openai",
@@ -11702,7 +11692,7 @@
   "published": "2026-11-19",
   "category": "Demos",
   "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/learn/deploying-daybreak-red": {
   "source": "openai",
@@ -11711,7 +11701,7 @@
   "published": "2026-11-19",
   "category": "Guides",
   "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/learn/codex-security-plugin-demo": {
   "source": "openai",
@@ -11720,7 +11710,7 @@
   "published": "2026-11-19",
   "category": "Demos",
   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/learn/pr-scans-demo": {
   "source": "openai",
@@ -11729,7 +11719,7 @@
   "published": "2026-11-19",
   "category": "Demos",
   "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/the-silent-consensus": {
   "source": "openai",
@@ -11738,7 +11728,7 @@
   "published": "2026-11-18",
   "category": "Intelligence Age",
   "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/research-acceleration-jagged-frontier": {
   "source": "openai",
@@ -11747,7 +11737,7 @@
   "published": "2026-11-18",
   "category": "Research",
   "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/sumitomo-life": {
   "source": "openai",
@@ -11756,7 +11746,7 @@
   "published": "2026-11-18",
   "category": "",
   "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/inside-the-codex-sandbox": {
   "source": "openai",
@@ -11765,7 +11755,7 @@
   "published": "2026-11-18",
   "category": "Engineering",
   "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/managing-frontier-ai-risk": {
   "source": "openai",
@@ -11774,7 +11764,7 @@
   "published": "2026-11-18",
   "category": "Safety and Alignment",
   "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/advancing-chip-design-with-our-models": {
   "source": "openai",
@@ -11783,7 +11773,7 @@
   "published": "2026-11-18",
   "category": "Research",
   "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
   "source": "openai",
@@ -11792,7 +11782,7 @@
   "published": "2026-11-18",
   "category": "Company",
   "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/introducing-gpt-6-2-astra-sol": {
   "source": "openai",
@@ -11801,7 +11791,7 @@
   "published": "2026-11-17",
   "category": "Product",
   "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai": {
   "source": "openai",
@@ -11810,7 +11800,7 @@
   "published": "2026-11-17",
   "category": "Global Affairs",
   "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/introducing-chatgpt-for-sales": {
   "source": "openai",
@@ -11819,7 +11809,7 @@
   "published": "2026-11-17",
   "category": "Product",
   "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/astra-law-6-2": {
   "source": "openai",
@@ -11828,7 +11818,7 @@
   "published": "2026-11-17",
   "category": "Company",
   "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/introducing-openai-for-chile": {
   "source": "openai",
@@ -11837,7 +11827,7 @@
   "published": "2026-11-17",
   "category": "Global Affairs",
   "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/expanding-chatgpt-for-academic-researchers": {
   "source": "openai",
@@ -11846,7 +11836,7 @@
   "published": "2026-11-16",
   "category": "Research",
   "summary": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/strengthening-online-child-safety": {
   "source": "openai",
@@ -11855,7 +11845,7 @@
   "published": "2026-11-16",
   "category": "Safety and Alignment",
   "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/science-at-the-frontier": {
   "source": "openai",
@@ -11864,7 +11854,7 @@
   "published": "2026-11-16",
   "category": "Research",
   "summary": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/revolut": {
   "source": "openai",
@@ -11873,7 +11863,7 @@
   "published": "2026-11-16",
   "category": "",
   "summary": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/lvmh-media-division-partnership": {
   "source": "openai",
@@ -11882,7 +11872,7 @@
   "published": "2026-11-16",
   "category": "Company",
   "summary": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/our-first-phase-of-embedded-assessments": {
   "source": "openai",
@@ -11891,7 +11881,7 @@
   "published": "2026-11-16",
   "category": "Safety and Alignment",
   "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
   "source": "openai",
@@ -11900,7 +11890,7 @@
   "published": "2026-11-16",
   "category": "Product",
   "summary": "",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
   "source": "openai",
@@ -11909,7 +11899,7 @@
   "published": "2026-11-16",
   "category": "Product",
   "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/the-kings-trust-and-openai": {
   "source": "openai",
@@ -11918,7 +11908,7 @@
   "published": "2026-11-16",
   "category": "Global Affairs",
   "summary": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/holiday-extras-dots": {
   "source": "openai",
@@ -11927,7 +11917,7 @@
   "published": "2026-11-16",
   "category": "",
   "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/step-toward-defining-the-standard-model": {
   "source": "openai",
@@ -11936,7 +11926,7 @@
   "published": "2026-11-15",
   "category": "Science",
   "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/our-new-blog-for-science": {
   "source": "openai",
@@ -11945,7 +11935,7 @@
   "published": "2026-11-15",
   "category": "Science",
   "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/introducing-chatgpt-wallet": {
   "source": "openai",
@@ -11954,7 +11944,7 @@
   "published": "2026-11-13",
   "category": "Product",
   "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/shield": {
   "source": "openai",
@@ -11963,7 +11953,7 @@
   "published": "2026-11-13",
   "category": "",
   "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/amplitude": {
   "source": "openai",
@@ -11972,16 +11962,16 @@
   "published": "2026-11-12",
   "category": "",
   "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/gondola": {
   "source": "openai",
   "title": "Gondola doubles revenue as its team builds more with Codex",
   "url": "https://openai.com/business/customer-stories/gondola",
   "published": "2026-11-12",
-  "category": "Startup",
+  "category": "",
   "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/holidays-extras-codex": {
   "source": "openai",
@@ -11990,7 +11980,7 @@
   "published": "2026-11-12",
   "category": "",
   "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/children-first-declaration": {
   "source": "openai",
@@ -11999,7 +11989,7 @@
   "published": "2026-11-12",
   "category": "Global Affairs",
   "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence": {
   "source": "openai",
@@ -12008,7 +11998,7 @@
   "published": "2026-11-12",
   "category": "",
   "summary": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/chatgpt-plus-for-veterans": {
   "source": "openai",
@@ -12017,7 +12007,7 @@
   "published": "2026-11-11",
   "category": "Company",
   "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/jiostar-vijay-seshadri": {
   "source": "openai",
@@ -12026,7 +12016,7 @@
   "published": "2026-11-11",
   "category": "",
   "summary": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/singapore-airlines-travel-work": {
   "source": "openai",
@@ -12035,7 +12025,7 @@
   "published": "2026-11-10",
   "category": "",
   "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/cogent-security": {
   "source": "openai",
@@ -12044,7 +12034,7 @@
   "published": "2026-11-10",
   "category": "Startup",
   "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/ads/customers/vistaprint": {
   "source": "openai",
@@ -12053,7 +12043,7 @@
   "published": "2026-11-09",
   "category": "",
   "summary": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
-  "is_new": true
+  "is_new": false
  },
  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
   "source": "anthropic",
@@ -12079,6 +12069,42 @@
   "title": "Anthropic prices initial public offering",
   "published": "2026-11-18",
   "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+  "category": "",
+  "is_new": true
+ },
+ "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+  "source": "openai",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "published": "2026-12-05",
+  "category": "Security",
+  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "is_new": true
+ },
+ "https://openai.com/index/expanding-ai-access-california-government": {
+  "source": "openai",
+  "title": "Expanding AI access for California’s public servants",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "published": "2026-12-04",
+  "category": "Global Affairs",
+  "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+  "is_new": true
+ },
+ "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+  "source": "openai",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "published": "2026-12-04",
+  "category": "Startup",
+  "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+  "is_new": true
+ },
+ "https://www.anthropic.com/news/joint-statement-cryptography": {
+  "source": "anthropic",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "published": "2026-12-05",
+  "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
   "category": "",
   "is_new": true
  }
