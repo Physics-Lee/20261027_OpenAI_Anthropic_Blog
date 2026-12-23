@@ -644,8 +644,7 @@
   "url": "https://openai.com/index/two-years-of-openai-academy",
   "published": "2026-09-23",
   "category": "Company",
-  "summary": "<p>Marking two years of OpenAI Academy and bringing AI skills to even more communities.</p>",
-  "is_new": false
+  "summary": "<p>Marking two years of OpenAI Academy and bringing AI skills to even more communities.</p>"
  },
  "https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense": {
   "source": "openai",
@@ -653,8 +652,7 @@
   "url": "https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense",
   "published": "2026-09-23",
   "category": "Global Affairs",
-  "summary": "<p>OpenAI is extending access to its Daybreak program to the Government of Ukraine to support the cyber defense of civilian infrastructure.</p>",
-  "is_new": false
+  "summary": "<p>OpenAI is extending access to its Daybreak program to the Government of Ukraine to support the cyber defense of civilian infrastructure.</p>"
  },
  "https://openai.com/index/harvey-from-context-to-confidence-with-astra": {
   "source": "openai",
@@ -662,8 +660,7 @@
   "url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
   "published": "2026-09-23",
   "category": "Startup",
-  "summary": "<p>GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on strategy.</p>",
-  "is_new": false
+  "summary": "<p>GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on strategy.</p>"
  },
  "https://openai.com/index/invideo-builds-with-gpt-6-astra": {
   "source": "openai",
@@ -671,8 +668,7 @@
   "url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
   "published": "2026-09-23",
   "category": "",
-  "summary": "<p>With GPT‑6 Astra, invideo plans edits with greater precision, improves color correction and grading threefold, and produces 50 custom effects in one day.</p>",
-  "is_new": false
+  "summary": "<p>With GPT‑6 Astra, invideo plans edits with greater precision, improves color correction and grading threefold, and produces 50 custom effects in one day.</p>"
  },
  "https://openai.com/index/sam-altman-un-security-council-remarks": {
   "source": "openai",
@@ -680,8 +676,7 @@
   "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
   "published": "2026-09-23",
   "category": "Global Affairs",
-  "summary": "<p>OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.</p>",
-  "is_new": false
+  "summary": "<p>OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.</p>"
  },
  "https://openai.com/index/ringg": {
   "source": "openai",
@@ -689,8 +684,7 @@
   "url": "https://openai.com/index/ringg",
   "published": "2026-09-23",
   "category": "",
-  "summary": "<p>Using GPT-5.6, Ringg powers multilingual agents across voice, chat, WhatsApp, and web for 90% less cost vs. GPT-4.1.</p>",
-  "is_new": false
+  "summary": "<p>Using GPT-5.6, Ringg powers multilingual agents across voice, chat, WhatsApp, and web for 90% less cost vs. GPT-4.1.</p>"
  },
  "https://openai.com/index/introducing-mentalhealthbench": {
   "source": "openai",
@@ -698,8 +692,7 @@
   "url": "https://openai.com/index/introducing-mentalhealthbench",
   "published": "2026-09-23",
   "category": "Publication",
-  "summary": "<p>MentalHealthBench is an expert-informed benchmark for evaluating helpful and safe AI responses across realistic mental health conversations.</p>",
-  "is_new": false
+  "summary": "<p>MentalHealthBench is an expert-informed benchmark for evaluating helpful and safe AI responses across realistic mental health conversations.</p>"
  },
  "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan": {
   "source": "openai",
@@ -707,8 +700,7 @@
   "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
   "published": "2026-09-23",
   "category": "Product",
-  "summary": "<p>ChatGPT Ads is expanding to Southeast Asia and Taiwan, giving eligible businesses new ways to reach people across more than 60 countries.</p>",
-  "is_new": false
+  "summary": "<p>ChatGPT Ads is expanding to Southeast Asia and Taiwan, giving eligible businesses new ways to reach people across more than 60 countries.</p>"
  },
  "https://openai.com/index/airbnb-gpt-6-astra": {
   "source": "openai",
@@ -716,8 +708,7 @@
   "url": "https://openai.com/index/airbnb-gpt-6-astra",
   "published": "2026-09-23",
   "category": "Company",
-  "summary": "<p>Learn how Airbnb is expanding access to GPT-6 Astra and OpenAI frontier models to help engineering teams solve bugs, design systems, and ship faster.</p>",
-  "is_new": false
+  "summary": "<p>Learn how Airbnb is expanding access to GPT-6 Astra and OpenAI frontier models to help engineering teams solve bugs, design systems, and ship faster.</p>"
  },
  "https://openai.com/index/grab-openai-ai-skills-southeast-asia": {
   "source": "openai",
@@ -725,8 +716,7 @@
   "url": "https://openai.com/index/grab-openai-ai-skills-southeast-asia",
   "published": "2026-09-23",
   "category": "Global Affairs",
-  "summary": "<p>OpenAI and Grab launch GO Forward with AI, a regional programme helping 30,000 partners build practical AI skills across Southeast Asia.</p>",
-  "is_new": false
+  "summary": "<p>OpenAI and Grab launch GO Forward with AI, a regional programme helping 30,000 partners build practical AI skills across Southeast Asia.</p>"
  },
  "https://openai.com/index/better-prompt-caching-for-gpt-6": {
   "source": "openai",
@@ -12084,7 +12074,7 @@
   "published": "2026-12-21",
   "category": "Release",
   "summary": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/gpt-ada-physics": {
   "source": "openai",
@@ -12093,7 +12083,7 @@
   "published": "2026-12-21",
   "category": "Science",
   "summary": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/next-generation-game-development": {
   "source": "openai",
@@ -12102,7 +12092,7 @@
   "published": "2026-12-21",
   "category": "Publication",
   "summary": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/introducing-gpt-6-2-cyber": {
   "source": "openai",
@@ -12111,7 +12101,7 @@
   "published": "2026-12-21",
   "category": "Product",
   "summary": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/human-oversight-of-ai-research": {
   "source": "openai",
@@ -12120,7 +12110,7 @@
   "published": "2026-12-18",
   "category": "Research",
   "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/how-we-built-intelligent-ui": {
   "source": "openai",
@@ -12129,7 +12119,7 @@
   "published": "2026-12-18",
   "category": "Engineering",
   "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/introducing-gpt-live-1-2": {
   "source": "openai",
@@ -12138,7 +12128,7 @@
   "published": "2026-12-18",
   "category": "Release",
   "summary": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/market-beyond-your-means": {
   "source": "openai",
@@ -12147,7 +12137,7 @@
   "published": "2026-12-18",
   "category": "Product",
   "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/qodo": {
   "source": "openai",
@@ -12156,7 +12146,7 @@
   "published": "2026-12-18",
   "category": "Startup",
   "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/faster-inference-with-etched": {
   "source": "openai",
@@ -12165,7 +12155,7 @@
   "published": "2026-12-18",
   "category": "",
   "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
   "source": "openai",
@@ -12174,7 +12164,7 @@
   "published": "2026-12-18",
   "category": "",
   "summary": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/global-post-election-report": {
   "source": "openai",
@@ -12183,7 +12173,7 @@
   "published": "2026-12-17",
   "category": "Global Affairs",
   "summary": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/perfectted": {
   "source": "openai",
@@ -12192,7 +12182,7 @@
   "published": "2026-12-17",
   "category": "",
   "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
   "source": "openai",
@@ -12201,7 +12191,7 @@
   "published": "2026-12-16",
   "category": "",
   "summary": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
   "source": "openai",
@@ -12210,7 +12200,7 @@
   "published": "2026-12-16",
   "category": "",
   "summary": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/dynamic-weird-machine-programming": {
   "source": "openai",
@@ -12219,7 +12209,7 @@
   "published": "2026-12-15",
   "category": "Research",
   "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/the-judgement-bubble": {
   "source": "openai",
@@ -12228,7 +12218,7 @@
   "published": "2026-12-15",
   "category": "Intelligence Age",
   "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/enterprise-ai-in-2027": {
   "source": "openai",
@@ -12237,7 +12227,7 @@
   "published": "2026-12-15",
   "category": "Company",
   "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/meesho-code-review-codex": {
   "source": "openai",
@@ -12246,7 +12236,7 @@
   "published": "2026-12-15",
   "category": "",
   "summary": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/norad-tracks-santa-2026": {
   "source": "openai",
@@ -12255,7 +12245,7 @@
   "published": "2026-12-14",
   "category": "",
   "summary": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/meet-skydive": {
   "source": "openai",
@@ -12264,7 +12254,7 @@
   "published": "2026-12-14",
   "category": "Product",
   "summary": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/preserving-human-understanding": {
   "source": "openai",
@@ -12273,7 +12263,7 @@
   "published": "2026-12-14",
   "category": "Company",
   "summary": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/is-insurance-the-answer": {
   "source": "openai",
@@ -12282,7 +12272,7 @@
   "published": "2026-12-14",
   "category": "Intelligence Age",
   "summary": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
   "source": "openai",
@@ -12291,7 +12281,7 @@
   "published": "2026-12-14",
   "category": "",
   "summary": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/mixi-codex": {
   "source": "openai",
@@ -12300,7 +12290,7 @@
   "published": "2026-12-14",
   "category": "",
   "summary": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
   "source": "openai",
@@ -12309,7 +12299,7 @@
   "published": "2026-12-14",
   "category": "",
   "summary": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/introducing-gpt-6-3-astra": {
   "source": "openai",
@@ -12318,7 +12308,7 @@
   "published": "2026-12-11",
   "category": "Product",
   "summary": "<p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/mozilla-firefox-security": {
   "source": "openai",
@@ -12327,7 +12317,7 @@
   "published": "2026-12-11",
   "category": "",
   "summary": "<p>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/investing-in-san-francisco-housing": {
   "source": "openai",
@@ -12336,7 +12326,7 @@
   "published": "2026-12-10",
   "category": "Global Affairs",
   "summary": "<p>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/honoring-human-rights-defenders": {
   "source": "openai",
@@ -12345,7 +12335,7 @@
   "published": "2026-12-10",
   "category": "Global Affairs",
   "summary": "<p>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/policies/au-privacy-information": {
   "source": "openai",
@@ -12354,7 +12344,7 @@
   "published": "2026-12-10",
   "category": "",
   "summary": "<p>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
   "source": "openai",
@@ -12363,7 +12353,7 @@
   "published": "2026-12-10",
   "category": "Research",
   "summary": "<p>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/learn/firmware-vulnerability-research-with-codex": {
   "source": "openai",
@@ -12372,7 +12362,7 @@
   "published": "2026-12-10",
   "category": "Guides",
   "summary": "<p>Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/violence-interventions-in-chatgpt": {
   "source": "openai",
@@ -12381,7 +12371,7 @@
   "published": "2026-12-09",
   "category": "Safety and Alignment",
   "summary": "<p>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/mazda-openai-automotive-design-astra": {
   "source": "openai",
@@ -12390,7 +12380,7 @@
   "published": "2026-12-09",
   "category": "AI Adoption",
   "summary": "<p>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
   "source": "openai",
@@ -12399,7 +12389,7 @@
   "published": "2026-12-09",
   "category": "Global Affairs",
   "summary": "<p>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/vulnerability-response-with-ai": {
   "source": "openai",
@@ -12408,7 +12398,7 @@
   "published": "2026-12-08",
   "category": "Security",
   "summary": "<p>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
   "source": "openai",
@@ -12417,7 +12407,7 @@
   "published": "2026-12-08",
   "category": "Startup",
   "summary": "<p>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://openai.com/index/millennium-expands-openai-access": {
   "source": "openai",
@@ -12426,7 +12416,7 @@
   "published": "2026-12-08",
   "category": "Company",
   "summary": "<p>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</p>",
-  "is_new": true
+  "is_new": false
  },
  "https://www.anthropic.com/news/updating-claudes-constitution": {
   "source": "anthropic",
@@ -12489,6 +12479,42 @@
   "published": "2026-12-10",
   "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
   "category": "",
+  "is_new": true
+ },
+ "https://openai.com/index/chatgpt-financial-services-updates": {
+  "source": "openai",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "published": "2026-12-22",
+  "category": "Product",
+  "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+  "is_new": true
+ },
+ "https://openai.com/index/openai-safety-cases-update": {
+  "source": "openai",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "published": "2026-12-22",
+  "category": "Safety and Alignment",
+  "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+  "is_new": true
+ },
+ "https://openai.com/index/opening-an-openai-office-in-canada": {
+  "source": "openai",
+  "title": "Opening an OpenAI Office in Canada",
+  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "published": "2026-12-22",
+  "category": "Company",
+  "summary": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
+  "is_new": true
+ },
+ "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+  "source": "openai",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "published": "2026-12-21",
+  "category": "Startup",
+  "summary": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
   "is_new": true
  }
 }
