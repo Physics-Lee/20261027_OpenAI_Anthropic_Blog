@@ -617,8 +617,7 @@
   "url": "https://openai.com/index/proaction",
   "published": "2026-09-25",
   "category": "",
-  "summary": "<p>With Codex, GPT-Live-1, and GPT-6 Astra, Proaction builds, operates, and sells modern fleet management faster.</p>",
-  "is_new": false
+  "summary": "<p>With Codex, GPT-Live-1, and GPT-6 Astra, Proaction builds, operates, and sells modern fleet management faster.</p>"
  },
  "https://openai.com/index/lowes": {
   "source": "openai",
@@ -626,8 +625,7 @@
   "url": "https://openai.com/index/lowes",
   "published": "2026-09-25",
   "category": "",
-  "summary": "<p>Lowe’s uses OpenAI models to power Mylow and Mylow Companion, helping customers and associates answer 25M+ questions and move home improvement projects forward.</p>",
-  "is_new": false
+  "summary": "<p>Lowe’s uses OpenAI models to power Mylow and Mylow Companion, helping customers and associates answer 25M+ questions and move home improvement projects forward.</p>"
  },
  "https://openai.com/index/wayfair": {
   "source": "openai",
@@ -635,8 +633,7 @@
   "url": "https://openai.com/index/wayfair",
   "published": "2026-09-25",
   "category": "",
-  "summary": "<p>Wayfair uses OpenAI models to improve ecommerce support and product catalog accuracy, automating ticket triage and enhancing millions of product attributes at scale.</p>",
-  "is_new": false
+  "summary": "<p>Wayfair uses OpenAI models to improve ecommerce support and product catalog accuracy, automating ticket triage and enhancing millions of product attributes at scale.</p>"
  },
  "https://openai.com/index/two-years-of-openai-academy": {
   "source": "openai",
@@ -12524,6 +12521,15 @@
   "published": "2026-12-23",
   "category": "Research",
   "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
+  "is_new": false
+ },
+ "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+  "source": "openai",
+  "title": "A Sonnet for Another Machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "published": "2026-12-23",
+  "category": "Safety and Alignment",
+  "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
   "is_new": true
  }
 }
